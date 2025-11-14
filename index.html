@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      /*RESET*/
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    /*BODY*/
+    .body{
+        font-family: 'Courier New', Courier, monospace;
+        background-color: #ff9fab;
+        color: #445;
+        line-height: 1.6;
+    }
+    /*HEADER*/
+    .hero{
+        background: linear-gradient(180deg, rgb(201, 154, 161),rgb(167, 97, 107));
+        padding: 60px 20px;
+        border-bottom: 4px solid #ffb6c1;
+    }
+    .profile-pic{
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 4px solid white;
+        box-shadow: 0 4px 8px rgba(255,193.202,0.5);
+        margin-bottom: 15px;
+    }
+    h1{
+        font-size: 2.2rem;
+        color: #ffb6c1;
+    }
+    p{
+        font-size: 1rem;
+        margin-top: 10px;
+    }
+    .pretty-btn{
+        display: inline-block;
+        background-color: #ffb6c1;
+        color: white;
+        text-decoration: none;
+        padding: 10px 20px;
+        border-radius: 25px;
+        font-weight: bold;
+        margin-top: 15px;
+        transition: background 0.3s ease;
+    }
+    .pretty-btn:hover{
+        background-color: #ff9fab;
+    }
+    /*SECTION STYLE*/
+    section{
+        padding: 50px 20px;
+    }
+    #about{
+        background-color: #fff0f6;
+        color: #333;
+        border-radius: 20px;
+        width: 80%;
+        margin: 30px auto;
+        box-shadow: 0 3px 8px rgba(255,182,193,0.5);
+    }
+    h2{
+        color: #ffb6c1;
+        margin-bottom: 15px;
+        font-size: 1.8rem;
+    }
+    /*GALLERY*/
+    #gallery{
+        background-color: #fdf2f8;
+    }
+    .gallery{
+        display:flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 20px;
+    }
+    img{
+        width: 250px;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 3px 10px rgba(255,182,193,0.5);
+        transition: transform 0.3s ease;
+    }
+    /*CONTACT*/
+    #contact{
+        background-color: #fff0f6;
+    }
+    #contact a{
+        color: #ff4d6d;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    #contacta:hover{
+        text-decoration: underline;
+    }
+    /*FOOTER*/
+    footer{
+        background-color: #ffd6e0;
+        padding: 15px;
+        color: #555;
+        font-size: 0.9rem;
+        border-top: 2px solid #ffb6c1;
+    }
+    /*MOBILE FRIENDLY*/
+    @media(max-width: 768px){
+        .gallery{
+            width: 90%;
+        }
+    }
+      
+    </style>
+</head>
+<body>
+    <!--HEADER/INTRO-->
+    <header class="hero">
+        <img src="./FB_IMG_17630889991971007.jpg" alt="My photo" width="100px" height="100px">
+        <h1>Hi I'm Lian Basas</h1>
+        <p>Welcome to my website </p>
+        <a href="#about" class="pretty-btn">learn more!</a>
+    </header>
+    <!--ABOUT-->
+    <section id="anout">
+        <h2>About me</h2>
+        <p>Hi I'm Lian Basas 16 years old who loves learning new<br>
+             things and exploring creative ideas. I enjoy at art,<br>
+             fashion. and spending time with my friend.My goal is <br>
+             to improve myself every day and achieve my dreams step by step.</p>
+    </section>
+    <!--GALLERY-->
+    <section id="gallery">
+        <h2>My gallery</h2>
+        <div class="gallery">
+            <img src="./Screenshot_20251114-150915_Gallery.jpg" alt="photo1" width="150px" height="150px">
+            <img src="./Screenshot_20251114-150928_Gallery.jpg" alt="">
+            <img src="./Screenshot_20251114-150938_Gallery.jpg" alt="">
+        </div>
+    </section>
+    <!--CONTACT-->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>you can contact me anytime through the following</p>
+        <ul>
+            <li>Instagram <a href="./@ur_mslianx.html"></a></li>
+            <li>Facebook <a href="./Lian Daz.html"></a></li>
+            <li>Email <a href="./basaslian8@gmail.com.html"></a></li>
+        </ul>
+    </section>
+    <!--FOOTER-->
+    <footer>
+        <p>Crafted with care by lian:)</p>
+    </footer>
+
+
+
+    
+</body>
+</html>
